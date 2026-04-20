@@ -1,0 +1,1865 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOUHFA تحفة — Huile Capillaire Bio & Naturelle | Algérie</title>
+<meta name="description" content="TOUHFA — Huile capillaire 100% bio et naturelle. Croissance, réparation et brillance. Fabriquée en Algérie avec des ingrédients purs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TOUHFA LANDING PAGE — LUXURY ORGANIC AESTHETIC
+   Deep Green + Gold | Algeria Market | French + Arabic
+   ============================================================ */
+
+:root {
+  --green-900: #071F17;
+  --green-800: #0B3D2E;
+  --green-700: #0F4D3A;
+  --green-600: #14664D;
+  --green-500: #1A8062;
+  --gold-500: #C8A84E;
+  --gold-400: #D4B962;
+  --gold-300: #E0CA7A;
+  --gold-600: #A8893D;
+  --gold-glow: rgba(200,168,78,0.12);
+  --gold-glow-strong: rgba(200,168,78,0.25);
+  --cream-100: #FDFAF3;
+  --cream-200: #F7F0E0;
+  --cream-300: #EDE4CE;
+  --beige: #D4C5A0;
+  --text-dark: #1A1A1A;
+  --text-body: #3A3A3A;
+  --text-muted: #6B6B5A;
+  --text-on-dark: #F0EBE0;
+  --text-on-dark-muted: #B8B0A0;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 40px;
+  --font-display: 'Cormorant Garamond', 'Noto Naskh Arabic', Georgia, serif;
+  --font-body: 'DM Sans', 'Noto Naskh Arabic', sans-serif;
+  --font-arabic: 'Noto Naskh Arabic', serif;
+  --shadow-soft: 0 4px 30px rgba(0,0,0,0.08);
+  --shadow-gold: 0 4px 30px rgba(200,168,78,0.15);
+  --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background: var(--cream-100);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; }
+
+/* ============================================================
+   CONTAINER & UTILITY
+   ============================================================ */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.container-narrow { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+.section-label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold-500);
+  margin-bottom: 12px;
+}
+
+.section-label-dark {
+  color: var(--gold-400);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--green-800);
+}
+
+.section-title-light {
+  color: var(--cream-100);
+}
+
+.arabic-text {
+  font-family: var(--font-arabic);
+  direction: rtl;
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 16px 40px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all var(--transition);
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary {
+  background: var(--gold-500);
+  color: var(--green-900);
+  box-shadow: var(--shadow-gold);
+}
+
+.btn-primary:hover {
+  background: var(--gold-400);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 40px rgba(200,168,78,0.3);
+}
+
+.btn-primary-dark {
+  background: var(--gold-500);
+  color: var(--green-900);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--green-800);
+  border: 2px solid var(--green-800);
+}
+
+.btn-outline:hover {
+  background: var(--green-800);
+  color: var(--cream-100);
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: white;
+  font-size: 1.05rem;
+  padding: 18px 44px;
+}
+
+.btn-whatsapp:hover {
+  background: #20BD5A;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(37,211,102,0.3);
+}
+
+.btn-whatsapp svg {
+  width: 22px;
+  height: 22px;
+  fill: white;
+}
+
+/* WhatsApp icon */
+.wa-icon {
+  width: 22px; height: 22px;
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(200,168,78,0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(200,168,78,0); }
+}
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================================================
+   1. NAVIGATION BAR
+   ============================================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 16px 0;
+  transition: all 0.4s ease;
+  background: transparent;
+}
+
+.navbar.scrolled {
+  background: rgba(7,31,23,0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 10px 0;
+  box-shadow: 0 2px 30px rgba(0,0,0,0.15);
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-logo-text {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--gold-500);
+  letter-spacing: 2px;
+}
+
+.nav-logo-arabic {
+  font-family: var(--font-arabic);
+  font-size: 1rem;
+  color: var(--gold-400);
+  opacity: 0.8;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--cream-200);
+  transition: color 0.3s;
+  letter-spacing: 0.5px;
+}
+
+.nav-links a:hover { color: var(--gold-500); }
+
+.nav-cta {
+  padding: 10px 28px !important;
+  font-size: 0.85rem !important;
+  border-radius: 50px;
+  background: var(--gold-500);
+  color: var(--green-900) !important;
+  font-weight: 600 !important;
+  transition: all var(--transition);
+}
+
+.nav-cta:hover {
+  background: var(--gold-400) !important;
+  color: var(--green-900) !important;
+}
+
+.nav-mobile-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 5px;
+}
+
+.nav-mobile-toggle span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: var(--gold-500);
+  transition: all 0.3s;
+}
+
+/* ============================================================
+   2. HERO SECTION
+   ============================================================ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(165deg, var(--green-900) 0%, var(--green-800) 40%, var(--green-700) 100%);
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -30%;
+  width: 80%;
+  height: 200%;
+  background: radial-gradient(ellipse, rgba(200,168,78,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background: linear-gradient(to top, var(--cream-100), transparent);
+  z-index: 2;
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  z-index: 3;
+  padding-top: 100px;
+  padding-bottom: 80px;
+}
+
+.hero-content {
+  animation: fadeUp 1s ease forwards;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(200,168,78,0.12);
+  border: 1px solid rgba(200,168,78,0.25);
+  border-radius: 50px;
+  padding: 8px 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--gold-400);
+  margin-bottom: 28px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold-500);
+  animation: pulseGlow 2s infinite;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--cream-100);
+  margin-bottom: 10px;
+}
+
+.hero-title-gold {
+  color: var(--gold-500);
+  display: block;
+}
+
+.hero-arabic-title {
+  font-family: var(--font-arabic);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: var(--gold-400);
+  direction: rtl;
+  margin-bottom: 24px;
+  opacity: 0.9;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--text-on-dark-muted);
+  max-width: 480px;
+  margin-bottom: 36px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(200,168,78,0.15);
+}
+
+.hero-stat-number {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold-500);
+  line-height: 1;
+}
+
+.hero-stat-label {
+  font-size: 0.8rem;
+  color: var(--text-on-dark-muted);
+  margin-top: 4px;
+  letter-spacing: 0.5px;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  animation: fadeUp 1s ease 0.3s forwards;
+  opacity: 0;
+}
+
+.hero-image img {
+  max-height: 600px;
+  width: auto;
+  border-radius: var(--radius-lg);
+  filter: drop-shadow(0 20px 60px rgba(0,0,0,0.3));
+  animation: float 6s ease-in-out infinite;
+}
+
+.hero-image-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200,168,78,0.15), transparent 70%);
+  filter: blur(60px);
+  z-index: -1;
+}
+
+/* ============================================================
+   3. SOCIAL PROOF BAR
+   ============================================================ */
+.proof-bar {
+  background: var(--cream-100);
+  padding: 40px 0;
+  position: relative;
+  z-index: 5;
+}
+
+.proof-bar-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.proof-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 24px;
+}
+
+.proof-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--green-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.proof-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--gold-500);
+}
+
+.proof-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--green-800);
+}
+
+.proof-text-sub {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.proof-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--cream-300);
+}
+
+/* ============================================================
+   4. PROBLEM / PAIN SECTION
+   ============================================================ */
+.pain-section {
+  padding: 100px 0;
+  background: var(--cream-100);
+}
+
+.pain-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.pain-header .section-title {
+  margin-bottom: 16px;
+}
+
+.pain-header p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.pain-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.pain-card {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 40px 32px;
+  text-align: center;
+  border: 1px solid var(--cream-300);
+  transition: all var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.pain-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold-500), var(--gold-300));
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.pain-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+  border-color: var(--gold-500);
+}
+
+.pain-card:hover::before { opacity: 1; }
+
+.pain-card-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--cream-200), var(--cream-300));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 1.8rem;
+}
+
+.pain-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--green-800);
+  margin-bottom: 12px;
+}
+
+.pain-card p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+/* ============================================================
+   5. SOLUTION / BENEFITS
+   ============================================================ */
+.solution-section {
+  padding: 100px 0;
+  background: var(--green-800);
+  position: relative;
+  overflow: hidden;
+}
+
+.solution-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(ellipse at 20% 50%, rgba(200,168,78,0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 50%, rgba(200,168,78,0.03) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.solution-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.solution-image img {
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.solution-content .section-label { color: var(--gold-400); }
+
+.solution-content .section-title {
+  color: var(--cream-100);
+  margin-bottom: 20px;
+}
+
+.solution-content > p {
+  font-size: 1.05rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+.benefit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.benefit-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.benefit-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  background: rgba(200,168,78,0.12);
+  border: 1px solid rgba(200,168,78,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.4rem;
+}
+
+.benefit-text h4 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--cream-100);
+  margin-bottom: 4px;
+}
+
+.benefit-text p {
+  font-size: 0.88rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.55;
+}
+
+/* ============================================================
+   6. HOW IT WORKS
+   ============================================================ */
+.howto-section {
+  padding: 100px 0;
+  background: var(--cream-100);
+}
+
+.howto-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.howto-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.howto-image img {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.step-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.step-number {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--green-800);
+  color: var(--gold-500);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-content h4 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--green-800);
+  margin-bottom: 6px;
+}
+
+.step-content p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   7. BEFORE / AFTER + TESTIMONIALS
+   ============================================================ */
+.testimonials-section {
+  padding: 100px 0;
+  background: linear-gradient(180deg, var(--cream-200) 0%, var(--cream-100) 100%);
+}
+
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.ba-image {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.ba-image img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonial-card {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 32px 28px;
+  border: 1px solid var(--cream-300);
+  position: relative;
+}
+
+.testimonial-stars {
+  color: var(--gold-500);
+  font-size: 1rem;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+}
+
+.testimonial-text {
+  font-size: 0.92rem;
+  color: var(--text-body);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.testimonial-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--green-800);
+  color: var(--gold-500);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.testimonial-name {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--green-800);
+}
+
+.testimonial-location {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* ============================================================
+   8. FEATURE GRID / INGREDIENTS
+   ============================================================ */
+.features-section {
+  padding: 100px 0;
+  background: var(--cream-100);
+}
+
+.features-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.features-showcase {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.features-image img {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  border: 1px solid var(--cream-300);
+  transition: all var(--transition);
+}
+
+.feature-card:hover {
+  border-color: var(--gold-500);
+  box-shadow: var(--shadow-gold);
+  transform: translateY(-2px);
+}
+
+.feature-card-icon {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+}
+
+.feature-card h4 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--green-800);
+  margin-bottom: 6px;
+}
+
+.feature-card p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+/* ============================================================
+   9. PRICING / VALUE STACK
+   ============================================================ */
+.pricing-section {
+  padding: 100px 0;
+  background: var(--green-800);
+  position: relative;
+  overflow: hidden;
+}
+
+.pricing-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(200,168,78,0.06), transparent 70%);
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.price-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(200,168,78,0.2);
+  border-radius: var(--radius-lg);
+  padding: 44px 36px;
+  text-align: center;
+  transition: all var(--transition);
+  position: relative;
+}
+
+.price-card.featured {
+  border-color: var(--gold-500);
+  background: rgba(200,168,78,0.08);
+  transform: scale(1.03);
+}
+
+.price-card.featured::before {
+  content: 'BEST-SELLER';
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gold-500);
+  color: var(--green-900);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 6px 20px;
+  border-radius: 50px;
+}
+
+.price-card:hover {
+  border-color: var(--gold-500);
+  transform: translateY(-4px);
+}
+
+.price-card.featured:hover {
+  transform: scale(1.03) translateY(-4px);
+}
+
+.price-card-image {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 24px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: rgba(255,255,255,0.05);
+}
+
+.price-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.price-card-title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--cream-100);
+  margin-bottom: 4px;
+}
+
+.price-card-subtitle {
+  font-size: 0.82rem;
+  color: var(--text-on-dark-muted);
+  margin-bottom: 20px;
+}
+
+.price-amount {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--gold-500);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.price-currency {
+  font-size: 0.9rem;
+  color: var(--text-on-dark-muted);
+  margin-bottom: 24px;
+}
+
+.price-features {
+  text-align: left;
+  margin-bottom: 28px;
+}
+
+.price-feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 0.88rem;
+  color: var(--text-on-dark-muted);
+}
+
+.price-feature-check {
+  color: var(--gold-500);
+  font-weight: 700;
+}
+
+/* ============================================================
+   10. FAQ
+   ============================================================ */
+.faq-section {
+  padding: 100px 0;
+  background: var(--cream-100);
+}
+
+.faq-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.faq-list {
+  max-width: 750px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  background: white;
+  border: 1px solid var(--cream-300);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: all var(--transition);
+}
+
+.faq-item.active {
+  border-color: var(--gold-500);
+  box-shadow: var(--shadow-gold);
+}
+
+.faq-question {
+  padding: 22px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: var(--green-800);
+  transition: color 0.3s;
+}
+
+.faq-question:hover { color: var(--gold-600); }
+
+.faq-toggle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--cream-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: var(--green-800);
+  transition: all 0.3s;
+  flex-shrink: 0;
+}
+
+.faq-item.active .faq-toggle {
+  background: var(--gold-500);
+  color: var(--green-900);
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 300px;
+  padding: 0 28px 22px;
+}
+
+.faq-answer p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* ============================================================
+   11. FINAL CTA
+   ============================================================ */
+.final-cta {
+  padding: 100px 0;
+  background: linear-gradient(165deg, var(--green-900) 0%, var(--green-800) 50%, var(--green-700) 100%);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.final-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(200,168,78,0.08), transparent 60%);
+}
+
+.final-cta-content {
+  position: relative;
+  z-index: 2;
+}
+
+.final-cta .section-title {
+  color: var(--cream-100);
+  margin-bottom: 8px;
+}
+
+.final-cta-arabic {
+  font-family: var(--font-arabic);
+  font-size: 1.8rem;
+  color: var(--gold-400);
+  direction: rtl;
+  margin-bottom: 20px;
+}
+
+.final-cta p {
+  font-size: 1.05rem;
+  color: var(--text-on-dark-muted);
+  max-width: 500px;
+  margin: 0 auto 36px;
+  line-height: 1.7;
+}
+
+.final-cta-urgency {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(200,168,78,0.1);
+  border: 1px solid rgba(200,168,78,0.2);
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-size: 0.85rem;
+  color: var(--gold-400);
+  margin-bottom: 28px;
+  font-weight: 500;
+}
+
+/* ============================================================
+   12. FOOTER
+   ============================================================ */
+.footer {
+  background: var(--green-900);
+  padding: 48px 0 28px;
+  border-top: 1px solid rgba(200,168,78,0.1);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-brand-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gold-500);
+  letter-spacing: 2px;
+}
+
+.footer-brand-tagline {
+  font-size: 0.78rem;
+  color: var(--text-on-dark-muted);
+}
+
+.footer-social {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-social a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(200,168,78,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-400);
+  transition: all 0.3s;
+  font-size: 1.1rem;
+}
+
+.footer-social a:hover {
+  background: var(--gold-500);
+  color: var(--green-900);
+  border-color: var(--gold-500);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(200,168,78,0.08);
+  font-size: 0.78rem;
+  color: var(--text-on-dark-muted);
+}
+
+/* ============================================================
+   FLOATING WHATSAPP BUTTON
+   ============================================================ */
+.floating-wa {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25D366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  z-index: 999;
+  transition: all 0.3s;
+  animation: pulseGlow 2s infinite;
+}
+
+.floating-wa:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 30px rgba(37,211,102,0.5);
+}
+
+.floating-wa svg {
+  width: 30px;
+  height: 30px;
+  fill: white;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 992px) {
+  .hero .container { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+  .hero-subtitle { margin: 0 auto 36px; }
+  .hero-buttons { justify-content: center; }
+  .hero-stats { justify-content: center; }
+  .hero-image img { max-height: 420px; }
+  .solution-grid { grid-template-columns: 1fr; }
+  .solution-image { order: -1; }
+  .howto-grid { grid-template-columns: 1fr; }
+  .features-showcase { grid-template-columns: 1fr; }
+  .pricing-grid { grid-template-columns: 1fr; max-width: 400px; }
+  .price-card.featured { transform: none; }
+  .price-card.featured:hover { transform: translateY(-4px); }
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-mobile-toggle { display: flex; }
+  .pain-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .features-grid { grid-template-columns: 1fr; }
+  .proof-bar-inner { flex-direction: column; gap: 20px; }
+  .proof-divider { width: 60px; height: 1px; }
+  .hero-stats { flex-direction: column; gap: 20px; align-items: center; }
+  .footer-inner { flex-direction: column; text-align: center; }
+  .btn { padding: 14px 32px; font-size: 0.95rem; }
+  .hero-title { font-size: 2.4rem; }
+}
+
+@media (max-width: 480px) {
+  .hero { min-height: auto; padding: 80px 0 40px; }
+  .hero .container { padding-top: 60px; }
+  .hero-buttons { flex-direction: column; align-items: center; }
+  .btn { width: 100%; max-width: 320px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#" class="nav-logo">
+      <span class="nav-logo-text">TOUHFA</span>
+      <span class="nav-logo-arabic">تحفة</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#benefits">Bienfaits</a></li>
+      <li><a href="#howto">Utilisation</a></li>
+      <li><a href="#ingredients">Ingrédients</a></li>
+      <li><a href="#pricing">Prix</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="https://wa.me/213XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20TOUHFA" class="nav-cta">Commander</a></li>
+    </ul>
+    <button class="nav-mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show-mobile')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        100% Bio & Naturel · Fabriqué en Algérie
+      </div>
+      <h1 class="hero-title">
+        Vos Cheveux Méritent
+        <span class="hero-title-gold">Un Trésor.</span>
+      </h1>
+      <p class="hero-arabic-title">شعرك يستاهل تحفة</p>
+      <p class="hero-subtitle">
+        Huile capillaire bio aux ingrédients naturels d'exception. Croissance, force et brillance — résultats visibles en 3 semaines.
+      </p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/213XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20TOUHFA" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" class="wa-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Commander via WhatsApp
+        </a>
+        <a href="#benefits" class="btn btn-outline" style="border-color: rgba(200,168,78,0.4); color: var(--gold-400);">
+          Découvrir →
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-number">500+</div>
+          <div class="hero-stat-label">Clientes satisfaites</div>
+        </div>
+        <div>
+          <div class="hero-stat-number">100%</div>
+          <div class="hero-stat-label">Ingrédients naturels</div>
+        </div>
+        <div>
+          <div class="hero-stat-number">3 sem.</div>
+          <div class="hero-stat-label">Résultats visibles</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-image-glow"></div>
+      <img src="product-solo.jpeg" alt="TOUHFA Huile Capillaire Bio 100ml" loading="eager">
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SOCIAL PROOF BAR ==================== -->
+<section class="proof-bar">
+  <div class="container">
+    <div class="proof-bar-inner">
+      <div class="proof-item">
+        <div class="proof-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <div>
+          <div class="proof-text">100% Bio & Naturel</div>
+          <div class="proof-text-sub">Sans produits chimiques</div>
+        </div>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <div class="proof-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <div>
+          <div class="proof-text">Fabriqué en Algérie</div>
+          <div class="proof-text-sub">Avec fierté et passion</div>
+        </div>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <div class="proof-icon">
+          <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+        </div>
+        <div>
+          <div class="proof-text">500+ Clientes</div>
+          <div class="proof-text-sub">Leur font confiance</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PROBLEM / PAIN ==================== -->
+<section class="pain-section animate-on-scroll" id="problem">
+  <div class="container">
+    <div class="pain-header">
+      <div class="section-label">Le Problème</div>
+      <h2 class="section-title">Vos cheveux souffrent en silence</h2>
+      <p>Les produits chimiques, la chaleur et le stress abîment vos cheveux chaque jour. Il est temps de revenir à la nature.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-card-icon">💔</div>
+        <h3>Cheveux cassants & abîmés</h3>
+        <p>Les produits chimiques et la chaleur fragilisent la fibre capillaire. Vos cheveux deviennent secs, ternes et sans vie.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-card-icon">📉</div>
+        <h3>Chute de cheveux</h3>
+        <p>Vous perdez trop de cheveux chaque jour ? Le stress, l'alimentation et les mauvais produits accélèrent la chute.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-card-icon">🧪</div>
+        <h3>Produits chimiques nocifs</h3>
+        <p>Sulfates, parabènes, silicones… La plupart des produits du marché contiennent des ingrédients qui détruisent vos cheveux.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SOLUTION / BENEFITS ==================== -->
+<section class="solution-section animate-on-scroll" id="benefits">
+  <div class="container">
+    <div class="solution-grid">
+      <div class="solution-image">
+        <img src="benefits.jpeg" alt="TOUHFA bienfaits — nourrir, renforcer, briller" loading="lazy">
+      </div>
+      <div class="solution-content">
+        <div class="section-label">La Solution</div>
+        <h2 class="section-title section-title-light">TOUHFA — Le secret de la nature pour vos cheveux</h2>
+        <p>Une formule ancestrale algérienne enrichie d'huiles précieuses pour transformer vos cheveux en 3 semaines.</p>
+        <div class="benefit-list">
+          <div class="benefit-item">
+            <div class="benefit-icon">🌱</div>
+            <div class="benefit-text">
+              <h4>Croissance Naturelle</h4>
+              <p>Stimule les follicules pileux et favorise la pousse grâce à l'huile de ricin et au romarin.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">🔧</div>
+            <div class="benefit-text">
+              <h4>Réparation Profonde</h4>
+              <p>L'huile d'argan et la vitamine E réparent les pointes fourchues et renforcent la fibre capillaire.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">✨</div>
+            <div class="benefit-text">
+              <h4>Brillance Durable</h4>
+              <p>L'huile de nigelle nourrit en profondeur et offre une brillance naturelle sans effet gras.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== HOW IT WORKS ==================== -->
+<section class="howto-section animate-on-scroll" id="howto">
+  <div class="container">
+    <div class="howto-header">
+      <div class="section-label">Mode d'Emploi</div>
+      <h2 class="section-title">Simple. Naturel. Efficace.</h2>
+    </div>
+    <div class="howto-grid">
+      <div class="howto-image">
+        <img src="howto.jpeg" alt="Comment utiliser TOUHFA — guide étape par étape" loading="lazy">
+      </div>
+      <div class="steps-list">
+        <div class="step-item">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>Brossez & Démêlez</h4>
+            <p>Commencez par brosser vos cheveux pour éliminer les nœuds et préparer le cuir chevelu.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Appliquez & Massez</h4>
+            <p>Déposez quelques gouttes sur le cuir chevelu et les longueurs. Massez doucement pendant 2-3 minutes pour stimuler la circulation.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Laissez Poser</h4>
+            <p>Laissez agir au minimum 30 minutes. Pour un soin intensif, gardez toute la nuit. Lavez avec un shampoing doux sans sulfate.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-number">✓</div>
+          <div class="step-content">
+            <h4>Admirez le Résultat</h4>
+            <p>Utilisez 2 à 3 fois par semaine pour des résultats optimaux. La constance est la clé de la transformation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BEFORE/AFTER + TESTIMONIALS ==================== -->
+<section class="testimonials-section animate-on-scroll" id="results">
+  <div class="container">
+    <div class="testimonials-header">
+      <div class="section-label">Résultats Réels</div>
+      <h2 class="section-title">Elles ont fait confiance à TOUHFA</h2>
+    </div>
+    <div class="ba-image">
+      <img src="before-after.jpeg" alt="Avant et après utilisation de TOUHFA — transformation capillaire" loading="lazy">
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Après 3 semaines d'utilisation, mes cheveux ont complètement changé. Plus de chute, plus de brillance. Je ne peux plus m'en passer !"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">S</div>
+          <div>
+            <div class="testimonial-name">Sarah M.</div>
+            <div class="testimonial-location">Alger</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"J'ai tout essayé avant TOUHFA. C'est le seul produit naturel qui a vraiment donné des résultats sur mes cheveux abîmés par le lissage."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Amina K.</div>
+            <div class="testimonial-location">Oran</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Mon mari utilise l'huile pour barbe et moi l'huile capillaire. Toute la famille est conquise ! Le packaging est magnifique aussi."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">L</div>
+          <div>
+            <div class="testimonial-name">Lina B.</div>
+            <div class="testimonial-location">Constantine</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FEATURES / INGREDIENTS ==================== -->
+<section class="features-section animate-on-scroll" id="ingredients">
+  <div class="container">
+    <div class="features-header">
+      <div class="section-label">Ingrédients Précieux</div>
+      <h2 class="section-title">La puissance de la nature dans chaque goutte</h2>
+    </div>
+    <div class="features-showcase">
+      <div class="features-image">
+        <img src="ingredients.jpeg" alt="Ingrédients TOUHFA — Argan, Ricin, Nigelle, Romarin, Vitamine E" loading="lazy">
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-card-icon">🌰</div>
+          <h4>Huile d'Argan</h4>
+          <p>L'or liquide du Maghreb. Nourrit, hydrate et protège la fibre capillaire.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">🖤</div>
+          <h4>Huile de Nigelle</h4>
+          <p>Anti-chute puissante. Renforce les racines et stimule la croissance.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">💧</div>
+          <h4>Huile de Ricin</h4>
+          <p>Épaissit et densifie les cheveux fins. Accélère la pousse naturellement.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">🌿</div>
+          <h4>Romarin Essentiel</h4>
+          <p>Stimule la circulation sanguine du cuir chevelu. Anti-pelliculaire naturel.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">💛</div>
+          <h4>Vitamine E</h4>
+          <p>Antioxydant puissant. Protège contre les dommages et nourrit en profondeur.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon">🍃</div>
+          <h4>100% Naturel</h4>
+          <p>Sans sulfates, sans parabènes, sans silicones. Juste la nature, rien d'autre.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PRICING ==================== -->
+<section class="pricing-section animate-on-scroll" id="pricing">
+  <div class="container">
+    <div class="pricing-header">
+      <div class="section-label section-label-dark">Nos Produits</div>
+      <h2 class="section-title section-title-light">Choisissez votre TOUHFA</h2>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card featured">
+        <div class="price-card-image">
+          <img src="product-solo.jpeg" alt="TOUHFA Huile Capillaire Bio 100ml">
+        </div>
+        <div class="price-card-title">Huile Capillaire</div>
+        <div class="price-card-subtitle">100 ml / 3.4 fl. oz.</div>
+        <div class="price-amount">2 500 DA</div>
+        <div class="price-currency">Livraison disponible partout en Algérie</div>
+        <div class="price-features">
+          <div class="price-feature"><span class="price-feature-check">✓</span> Croissance & force</div>
+          <div class="price-feature"><span class="price-feature-check">✓</span> Réparation profonde</div>
+          <div class="price-feature"><span class="price-feature-check">✓</span> Brillance naturelle</div>
+          <div class="price-feature"><span class="price-feature-check">✓</span> Pour tous types de cheveux</div>
+        </div>
+        <a href="https://wa.me/213XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20TOUHFA%20Huile%20Capillaire" class="btn btn-whatsapp" style="width:100%;">
+          <svg viewBox="0 0 24 24" class="wa-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Commander
+        </a>
+      </div>
+      <div class="price-card">
+        <div class="price-card-image">
+          <img src="product-duo.jpeg" alt="TOUHFA Huile de Barbe 30ml">
+        </div>
+        <div class="price-card-title">Huile de Barbe</div>
+        <div class="price-card-subtitle">30 ml / 1 fl. oz.</div>
+        <div class="price-amount">1 500 DA</div>
+        <div class="price-currency">Pour une barbe douce et soignée</div>
+        <div class="price-features">
+          <div class="price-feature"><span class="price-feature-check">✓</span> Hydrate & adoucit</div>
+          <div class="price-feature"><span class="price-feature-check">✓</span> Réduit les démangeaisons</div>
+          <div class="price-feature"><span class="price-feature-check">✓</span> Favorise la pousse</div>
+          <div class="price-feature"><span class="price-feature-check">✓</span> Parfum naturel subtil</div>
+        </div>
+        <a href="https://wa.me/213XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20TOUHFA%20Huile%20de%20Barbe" class="btn btn-whatsapp" style="width:100%;">
+          <svg viewBox="0 0 24 24" class="wa-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Commander
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FAQ ==================== -->
+<section class="faq-section animate-on-scroll" id="faq">
+  <div class="container">
+    <div class="faq-header">
+      <div class="section-label">Questions Fréquentes</div>
+      <h2 class="section-title">Tout ce que vous devez savoir</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item active">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          TOUHFA convient-elle à tous les types de cheveux ?
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Oui ! Notre formule est conçue pour tous les types de cheveux — lisses, ondulés, bouclés ou crépus. Les huiles naturelles s'adaptent aux besoins spécifiques de chaque chevelure.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Au bout de combien de temps voit-on les résultats ?
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>La plupart de nos clientes constatent une amélioration visible dès 2 à 3 semaines d'utilisation régulière (2-3 fois par semaine). Pour des résultats optimaux, nous recommandons un usage continu pendant au moins 6 semaines.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Est-ce que l'huile est vraiment 100% naturelle ?
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Absolument. TOUHFA contient uniquement des huiles pures et naturelles : argan, nigelle, ricin, huile essentielle de romarin et vitamine E. Aucun sulfate, aucun parabène, aucun silicone, aucun produit chimique.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Comment se passe la livraison ?
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Nous livrons partout en Algérie. La commande se fait via WhatsApp. Paiement à la livraison (cash). Délai de livraison : 2-5 jours selon votre wilaya.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Les hommes peuvent-ils utiliser TOUHFA ?
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Bien sûr ! Nous avons une huile capillaire pour les cheveux (hommes et femmes) et une huile de barbe spécialement formulée pour les hommes. De nombreux clients utilisent les deux pour des résultats complets.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FINAL CTA ==================== -->
+<section class="final-cta" id="order">
+  <div class="final-cta-content">
+    <div class="section-label section-label-dark">Commandez Maintenant</div>
+    <h2 class="section-title section-title-light">Offrez à vos cheveux le soin qu'ils méritent</h2>
+    <div class="final-cta-arabic">شعرك يستاهل تحفة — اطلبي الآن</div>
+    <div class="final-cta-urgency">
+      🔥 Stock limité — Les commandes sont ouvertes
+    </div>
+    <p>Commandez directement via WhatsApp. Paiement à la livraison. Livraison partout en Algérie.</p>
+    <a href="https://wa.me/213XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20TOUHFA%20%F0%9F%8C%BF" class="btn btn-whatsapp" style="font-size:1.1rem; padding: 20px 48px;">
+      <svg viewBox="0 0 24 24" class="wa-icon" style="width:26px;height:26px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Commander via WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div>
+          <div class="footer-brand-name">TOUHFA تحفة</div>
+          <div class="footer-brand-tagline">Huile capillaire 100% bio & naturelle</div>
+        </div>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="https://wa.me/213XXXXXXXXX" aria-label="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 TOUHFA. Tous droits réservés. Fabriqué avec ❤️ en Algérie.
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== FLOATING WHATSAPP ==================== -->
+<a href="https://wa.me/213XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20TOUHFA" class="floating-wa" aria-label="Commander via WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- ==================== SCRIPTS ==================== -->
+<script>
+// Navbar scroll effect
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// FAQ toggle
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const wasActive = item.classList.contains('active');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+  if (!wasActive) item.classList.add('active');
+}
+
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+// Mobile nav
+const style = document.createElement('style');
+style.textContent = `
+  @media (max-width: 768px) {
+    .nav-links.show-mobile {
+      display: flex !important;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: rgba(7,31,23,0.98);
+      backdrop-filter: blur(20px);
+      padding: 20px;
+      gap: 16px;
+      border-bottom: 1px solid rgba(200,168,78,0.15);
+    }
+  }
+`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>
